@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="TestTask.Tests/TestTask.Tests.csproj" />
   <Project Path="TestTask/TestTask.csproj" />
 </Solution>
